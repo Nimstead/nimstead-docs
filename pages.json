@@ -392,6 +392,13 @@
     "product": "assure"
   },
   {
+    "source": "docs/explanation/post-quantum.md",
+    "slug": "explanation/post-quantum",
+    "title": "Quantum-safe signatures and links",
+    "group": "Explanation",
+    "product": "assure"
+  },
+  {
     "source": "docs/explanation/coverage-limits.md",
     "slug": "explanation/coverage-limits",
     "title": "Coverage and known limits",
