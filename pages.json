@@ -35,6 +35,13 @@
     "product": "assure"
   },
   {
+    "source": "docs/how-to/enrol-mac.md",
+    "slug": "how-to/enrol-mac",
+    "title": "Enrol a Mac",
+    "group": "How-to guides",
+    "product": "assure"
+  },
+  {
     "source": "docs/how-to/deploy-group-policy.md",
     "slug": "how-to/deploy-group-policy",
     "title": "Deploy through Group Policy",
