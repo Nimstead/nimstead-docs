@@ -191,6 +191,7 @@
   {
     "source": "CONTRIBUTING.md",
     "slug": "how-to/contribute",
+    "description": "Set up a development checkout of Nimstead Assure, run its tests and propose a change.",
     "title": "Contribute to Assure",
     "group": "How-to guides",
     "product": "assure"
@@ -352,6 +353,7 @@
   {
     "source": "docs/reference/glossary.md",
     "slug": "reference/glossary",
+    "description": "What Assure means by asset, finding, coverage, confidence, priority and the other terms in these pages.",
     "title": "Glossary",
     "group": "Reference",
     "product": "assure"
@@ -646,6 +648,7 @@
   {
     "source": "docs/how-to/see-attack-paths.md",
     "slug": "how-to/see-attack-paths",
+    "description": "See how an attacker gets from the network to root on each Linux machine, which machines one compromise leads to, and which single fix cuts the most off.",
     "title": "See how an attacker would move between your Linux machines, and what to cut first",
     "group": "How-to guides",
     "product": "assure"

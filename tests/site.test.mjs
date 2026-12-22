@@ -56,3 +56,16 @@ test('API lookup includes the downloadable schema and the complete endpoint cata
   assert.match(html, /href="\/reference\/openapi.json"/);
   assert.match(html, /Asset upload\/agent key or admin session/);
 });
+
+test('every listed page has a search description and the search page stays out of results', () => {
+  const urls = [...readFileSync('dist/sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/docs\.nimstead\.systems([^<]+)/g)].map(m => m[1]);
+  for (const url of urls) {
+    const html = readFileSync(`dist${url}index.html`, 'utf8');
+    const description = html.match(/<meta name="description" content="([^"]*)"/)[1];
+    assert.ok(description, `${url} has no description`);
+    assert.doesNotMatch(html, /name="robots"/);
+  }
+  assert.match(readFileSync('dist/pulse/how-to/handover/index.html', 'utf8'), /name="description" content="Prepare plain text [^"]*independent of table filters\."/, 'Whole sentences, not a cut at 160 characters');
+  assert.ok(!urls.includes('/search/'));
+  assert.match(readFileSync('dist/search/index.html', 'utf8'), /<meta name="robots" content="noindex">/);
+});
