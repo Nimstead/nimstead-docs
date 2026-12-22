@@ -40,7 +40,7 @@ To deploy by hand: `npx cf build`, then `npx cf deploy --prebuilt` (with `cf aut
 ## Maintain content
 
 1. Edit Assure's pages in the Assure repo, and Pulse's under `docs/pulse/` here.
-2. Add a record to `pages.json` for each new published page: its `source` (relative to the Assure repo for Assure, or `docs/pulse/...` for Pulse), `slug`, `title`, Diataxis `group`, and `product`. Add new products to `products.json`.
+2. Add a record to `pages.json` for each new published page: its `source` (relative to the Assure repo for Assure, or `docs/pulse/...` for Pulse), `slug`, `title`, Diataxis `group`, and `product`. Search results show the page's opening sentences; add a `description` only if it has none. Add new products to `products.json`.
 3. Build, test, and check desktop and phone layouts before merging.
 4. Link historical plans to their repository source, rather than presenting them as current operator instructions.
 
